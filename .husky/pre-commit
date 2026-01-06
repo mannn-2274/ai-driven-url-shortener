@@ -1,0 +1,4 @@
+npm run lint
+npm run type-check
+# Format check only (not auto-format to avoid changing uncommitted files)
+# npm run format

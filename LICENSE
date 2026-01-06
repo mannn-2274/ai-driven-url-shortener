@@ -1,0 +1,28 @@
+# URL Shortener
+
+This project is a modern URL shortener application built with Next.js, TypeScript, and Tailwind CSS.
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view the application.
+
+## Features
+
+- Create short URLs
+- Track clicks and analytics  
+- Device detection
+- Markdown support for descriptions
+- Fully responsive design
+
+## Documentation
+
+See [README.md](./README.md) for complete documentation.
+
+## License
+
+MIT

@@ -1,0 +1,3 @@
+npm run test:ci
+# E2E tests skipped for now (not implemented yet)
+# npm run test:e2e:ci
